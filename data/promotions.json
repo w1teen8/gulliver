@@ -1,0 +1,80 @@
+[
+  {
+    "id": "promo-brocard-sale",
+    "title": "До -40% на нішеву парфумерію",
+    "storeId": "brocard",
+    "storeName": "BROCARD",
+    "description": "Знижки на обрані аромати преміум-брендів.",
+    "fullDescription": "У BROCARD стартував літній розпродаж: знижки до 40% на нішеву та селективну парфумерію, а також подарунок при покупці від 2000 грн. Пропозиція діє до вичерпання товару в межах акційного асортименту.",
+    "gradient": "linear-gradient(135deg, hsl(330 55% 32%), hsl(20 70% 45%))",
+    "startDate": "2026-06-20",
+    "endDate": "2026-07-20",
+    "floorId": "f1",
+    "badge": "-40%"
+  },
+  {
+    "id": "promo-lacoste-summer",
+    "title": "Літня колекція Lacoste",
+    "storeId": "lacoste",
+    "storeName": "Lacoste",
+    "description": "Нове поло та взуття вже в магазині.",
+    "fullDescription": "Свіжа літня колекція Lacoste вже доступна в бутику на 1 поверсі: поло, легкі кросівки та аксесуари. При купівлі двох речей — знижка 15% на другу позицію.",
+    "gradient": "linear-gradient(135deg, hsl(150 45% 20%), hsl(150 40% 38%))",
+    "startDate": "2026-06-01",
+    "endDate": "2026-07-31",
+    "floorId": "f1",
+    "badge": "НОВИНКА"
+  },
+  {
+    "id": "promo-pandora-gift",
+    "title": "Подарунок за покупку від 3000 грн",
+    "storeId": "pandora",
+    "storeName": "Pandora",
+    "description": "Ювелірна скринька у подарунок.",
+    "fullDescription": "При покупці прикрас Pandora на суму від 3000 грн ви отримуєте фірмову ювелірну скриньку в подарунок. Акція діє на всі колекції, включно з новинками сезону.",
+    "gradient": "linear-gradient(135deg, hsl(340 60% 35%), hsl(340 70% 55%))",
+    "startDate": "2026-07-01",
+    "endDate": "2026-07-31",
+    "floorId": "f2",
+    "badge": "ПОДАРУНОК"
+  },
+  {
+    "id": "promo-bowling-happy-hours",
+    "title": "Happy Hours у Gulliver Bowling",
+    "storeId": "gulliver-bowling",
+    "storeName": "Gulliver Bowling",
+    "description": "-30% на доріжки з 10:00 до 15:00 у будні.",
+    "fullDescription": "Щодня з 10:00 до 15:00, з понеділка по п'ятницю, оренда боулінг-доріжки коштує на 30% дешевше. Бронювання за телефоном або на рецепції клубу на 5 поверсі.",
+    "gradient": "linear-gradient(135deg, hsl(260 60% 30%), hsl(260 55% 50%))",
+    "startDate": "2026-06-15",
+    "endDate": "2026-08-31",
+    "floorId": "f5",
+    "badge": "-30%"
+  },
+  {
+    "id": "promo-carters-kids",
+    "title": "2+1 у подарунок на боді Carter's",
+    "storeId": "carters",
+    "storeName": "Carter's",
+    "description": "Третій виріб у подарунок при купівлі двох.",
+    "fullDescription": "При купівлі двох боді або повзунків Carter's третій виріб у подарунок. Акція поширюється на весь асортимент для новонароджених.",
+    "gradient": "linear-gradient(135deg, hsl(0 65% 35%), hsl(0 60% 55%))",
+    "startDate": "2026-06-25",
+    "endDate": "2026-07-25",
+    "floorId": "f4",
+    "badge": "2+1"
+  },
+  {
+    "id": "promo-cinema-tuesday",
+    "title": "Кіновівторок за 99 грн",
+    "storeId": "oscar-cinema",
+    "storeName": "Кінотеатр «Оскар»",
+    "description": "Квитки на будь-який сеанс у вівторок.",
+    "fullDescription": "Щовівторка квиток на будь-який сеанс у кінотеатрі «Оскар» коштує 99 грн незалежно від формату (2D). Кількість місць за акцією обмежена.",
+    "gradient": "linear-gradient(135deg, hsl(222 60% 14%), hsl(205 70% 40%))",
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "floorId": "f7",
+    "badge": "99 ГРН"
+  }
+]
